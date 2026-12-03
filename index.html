@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0E1621">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<title>Maintenance Tracker</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top"><div id="title" class="ttl">Maintenance Tracker</div><div id="status" class="stat"></div></header>
+<main id="view"></main>
+<button id="fab" class="fab" aria-label="Add service">+ Service</button>
+<nav class="tabs" id="tabs">
+  <a href="#/home" data-t="home"><i>▦</i>Home</a>
+  <a href="#/overdue" data-t="overdue"><i>!</i>Overdue<b id="odBadge"></b></a>
+  <a href="#/map" data-t="map"><i>▤</i>Map</a>
+  <a href="#/machines" data-t="machines"><i>⚙</i>Machines</a>
+  <a href="#/more" data-t="more"><i>⋯</i>More</a>
+</nav>
+<div id="sheet" class="sheet" hidden><div class="sheet-bg"></div><div class="sheet-box" id="sheetBox"></div></div>
+<div id="toast" class="toast" hidden></div>
+<script src="config.js"></script>
+<script src="logic.js"></script>
+<script src="xlsxlite.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
